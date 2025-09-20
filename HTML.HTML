@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Web Page</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;   /* Horizontally center */
+            align-items: center;       /* Vertically center */
+            background: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 400px;
+            padding: 20px;
+            background-color: hsla(170, 72%, 50%, 0.8);
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            color: white;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 80%;
+            padding: 8px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: none;
+        }
+
+        input[type="radio"] {
+            margin: 0 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 style="font-style: italic;">Login Page</h1>
+        <label>Name:</label><br>
+        <input type="text" name="username"><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password"><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male"> Male 
+        <input type="radio" name="gender" value="female"> Female <br><br>
+
+        <input type="submit" value="Login">
+    </div>
+</body>
+</html>
